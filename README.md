@@ -117,12 +117,6 @@ The app supports **English (LTR)** and **Arabic (RTL)**.
 - Emotion CSS cache switches between LTR and RTL plugins
 - All strings are in `src/i18n/locales/en.json` and `ar.json`
 
-To add a new language:
-
-1. Create `src/i18n/locales/fr.json`
-2. Import and register it in `src/i18n/index.js`
-3. Add a flag button in `LanguageSwitcher.jsx`
-
 ---
 
 ## 💳 Payment Architecture
@@ -159,10 +153,4 @@ To add a new language:
 
 ---
 
-## 📦 Build for Production
 
-```bash
-npm run build
-```
-
-Output is in the `dist/` folder — deploy to Vercel, Netlify, or any static host.
